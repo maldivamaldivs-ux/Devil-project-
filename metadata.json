@@ -1,0 +1,6 @@
+{
+  "name": "LIVE Rewards",
+  "description": "TikTok Coins Exchange & LIVE Rewards mobile app with real-time profile lookup, coin packages, custom amount keypad, and transaction history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
